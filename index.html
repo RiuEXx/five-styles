@@ -4,128 +4,44 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Five Styles</title>
-<meta name="description" content="Five Roblox Shorts, each in its own style. Watch them and tell me which one works.">
+<meta name="description" content="Five new Roblox Shorts, one style each.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0f0d0c">
+<meta name="theme-color" content="#14130f">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Five Styles">
-<meta property="og:description" content="Five Roblox Shorts, each in its own style. Watch them and tell me which one works.">
+<meta property="og:description" content="Five new Roblox Shorts, one style each.">
 <meta property="og:url" content="https://riuexx.github.io/five-styles/">
 <meta property="og:image" content="https://riuexx.github.io/five-styles/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/montserrat.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="style.css">
+<style>
+:root{--bg:#14130f;--ink:#f3eee2;--dim:#a79f8d;--line:#37342b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif;padding:28px clamp(16px,3vw,48px) 60px}
+h1{font-size:30px;margin:0 0 4px}
+p{margin:0}
+.lead{color:var(--dim);max-width:70ch;margin-bottom:24px}
+.films{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+@media(max-width:1150px){.films{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}}
+article{display:flex;flex-direction:column;gap:9px;border-top:3px solid var(--line);padding-top:12px}
+video{width:100%;aspect-ratio:9/16;background:#000;display:block;border-radius:4px}
+h2{font-size:18px;line-height:1.25;margin:0;min-height:2.5em}
+@media(max-width:540px){h2{min-height:0}}
+.meta{color:var(--dim);font-size:14px}
+</style>
 </head>
 <body>
-
-<header class="top">
-  <div class="intro">
-    <h1>Five Styles</h1>
-    <p>Five Roblox Shorts, each in its own style. I'm trying to settle on one, so watch them with the sound on and tell me what you think. There are four quick questions at the end.</p>
-  </div>
-  <nav class="strip" aria-label="The five films">
-    <a href="#one-lie"><img src="covers/one-lie.jpg" width="720" height="1280" alt="Film 1: She Lies Exactly Once a Day"></a>
-    <a href="#fox-price"><img src="covers/fox-price.jpg" width="720" height="1280" alt="Film 2: The Fox Who Takes Your Dearest Memory"></a>
-    <a href="#one-viewer"><img src="covers/one-viewer.jpg" width="720" height="1280" alt="Film 3: My Only Viewer Said Don't Turn Around"></a>
-    <a href="#hold-the-door"><img src="covers/hold-the-door.jpg" width="720" height="1280" alt="Film 4: Nobody in Class Ever Talks to Her"></a>
-    <a href="#day-48"><img src="covers/day-48.jpg" width="720" height="1280" alt="Film 5: I Lost to Her 47 Times Over Bread"></a>
-  </nav>
-</header>
-
-<main>
-  <section class="film one-lie" id="one-lie">
-    <div class="inner">
-      <h2>She lies exactly <em>once a day</em></h2>
-      <div class="player"><video controls playsinline preload="none" poster="stills/one-lie.jpg" src="films/one-lie.mp4"></video></div>
-      <div class="about">
-        <p class="kind">Film 1. School comedy, 54 seconds</p>
-        <p>Everyone can see how many times you've lied today. Hers always says 1.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="film fox-price" id="fox-price">
-    <div class="inner">
-      <h2>The Fox Who Takes Your Dearest Memory</h2>
-      <div class="player"><video controls playsinline preload="none" poster="stills/fox-price.jpg" src="films/fox-price.mp4"></video></div>
-      <div class="about">
-        <p class="kind">Film 2. Slow folk tale, 63 seconds</p>
-        <p>A fox will grant your wish. You pay with the memory you love most.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="film one-viewer" id="one-viewer">
-    <div class="inner">
-      <h2>my ONLY viewer said <em>"don't turn around"</em></h2>
-      <div class="player"><video controls playsinline preload="none" poster="stills/one-viewer.jpg" src="films/one-viewer.mp4"></video></div>
-      <div class="about">
-        <p class="kind">Film 3. Livestream, scary then funny, 56 seconds</p>
-        <p>She's streamed to the same one person for 1,095 nights. Tonight they finally type something.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="film hold-the-door" id="hold-the-door">
-    <div class="inner">
-      <h2>nobody in class ever talks to her</h2>
-      <div class="player"><video controls playsinline preload="none" poster="stills/hold-the-door.jpg" src="films/hold-the-door.mp4"></video></div>
-      <div class="about">
-        <p class="kind">Film 4. Sad and nearly silent, 63 seconds</p>
-        <p>Almost no talking in this one. Watch it to the end before you judge anyone.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="film day-48" id="day-48">
-    <div class="inner">
-      <h2><span>I lost to her</span> <em>47 times</em> <span>over bread</span></h2>
-      <div class="player"><video controls playsinline preload="none" poster="stills/day-48.jpg" src="films/day-48.mp4"></video></div>
-      <div class="about">
-        <p class="kind">Film 5. Anime action comedy, 55 seconds</p>
-        <p>The school sells one curry bread a day. She gets there first, every day.</p>
-      </div>
-    </div>
-  </section>
+<h1>Five Styles</h1>
+<p class="lead">Five new Shorts, one style each. Watch them with sound, at phone size if you can. Starting one pauses the others.</p>
+<main class="films">
+<article><video controls playsinline preload="none" poster="covers/one-lie.jpg" src="films/one-lie.mp4" aria-label="She Lies Exactly Once A Day"></video><h2>She Lies EXACTLY Once A Day</h2><p class="meta">Julia · 54 s · bright rule-world comedy</p></article>
+<article><video controls playsinline preload="none" poster="covers/fox-price.jpg" src="films/fox-price.mp4" aria-label="The Fox Who Takes Your Dearest Memory"></video><h2>The Fox Who Takes Your Dearest MEMORY</h2><p class="meta">Fox spirit · 63 s · slow folk tale</p></article>
+<article><video controls playsinline preload="none" poster="covers/one-viewer.jpg" src="films/one-viewer.mp4" aria-label="My Only Viewer Said Don't Turn Around"></video><h2>My ONLY Viewer Said "Don't Turn Around"</h2><p class="meta">Gamer girl · 56 s · livestream, scary then funny</p></article>
+<article><video controls playsinline preload="none" poster="covers/hold-the-door.jpg" src="films/hold-the-door.mp4" aria-label="Nobody In Class Ever Talked To Her"></video><h2>Nobody In Class Ever Talked To Her</h2><p class="meta">Shy girl · 63 s · sad, nearly silent</p></article>
+<article><video controls playsinline preload="none" poster="covers/day-48.jpg" src="films/day-48.mp4" aria-label="I Lost To Her 47 Times. Over Bread."></video><h2>I Lost To Her 47 Times. Over BREAD.</h2><p class="meta">Tsundere · 55 s · anime action comedy</p></article>
 </main>
-
-<footer class="ask">
-  <div class="inner">
-    <h2>So, what did you think?</h2>
-    <ol>
-      <li>Which one would you have scrolled past in the first 3 seconds?</li>
-      <li>Which one did you want to watch again?</li>
-      <li>Do the voices sound right?</li>
-      <li>Which character do you want to see more of?</li>
-    </ol>
-    <p>Message me your answers. Short is fine, and so is "I didn't like it."</p>
-    <p class="by">Riu</p>
-  </div>
-</footer>
-
-<script>
-const videos = [...document.querySelectorAll("video")];
-for (const video of videos) {
-  const title = video.closest("section").querySelector("h2").textContent.trim().replace(/\s+/g, " ");
-  video.setAttribute("aria-label", title);
-  // A big play button until the first play, then the browser's own controls.
-  const button = document.createElement("button");
-  button.type = "button";
-  button.className = "play";
-  button.setAttribute("aria-label", "Play " + title);
-  button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>';
-  video.controls = false;
-  video.after(button);
-  button.addEventListener("click", () => { video.play(); video.focus(); });
-  video.addEventListener("play", () => {
-    button.remove();
-    video.controls = true;
-    for (const other of videos) if (other !== video) other.pause();
-  });
-}
-</script>
+<script>const v=[...document.querySelectorAll("video")];v.forEach(a=>a.addEventListener("play",()=>v.forEach(b=>b!==a&&b.pause())))</script>
 </body>
 </html>
